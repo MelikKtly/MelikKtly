@@ -1,6 +1,6 @@
 {
  "user": "MelikKtly",
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "total": 398,
  "days": [
   {
@@ -1825,6 +1825,11 @@
   },
   {
    "date": "2026-11-29",
+   "count": 0,
+   "level": 0
+  },
+  {
+   "date": "2026-11-30",
    "count": 0,
    "level": 0
   }
